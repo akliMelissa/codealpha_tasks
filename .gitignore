@@ -1,0 +1,6 @@
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.exe
+my_midi_folder/
